@@ -2,8 +2,6 @@
 
 A **16-bit SRAM array** built from 6T bit cells and a 2-to-4 row decoder, covering transistor sizing, schematic design, custom layout, physical verification and post-layout simulation.
 
-**Nguyen Minh Quan (HCMUS) · August 2026**  
-**My contributions:** layout and design verification. Developed as a team academic project with Nguyen Hong Minh and Nguyen Hoang Khang.
 
 ![Layout of the 4×4 SRAM array from the original team report](docs/images/array-layout.png)
 
