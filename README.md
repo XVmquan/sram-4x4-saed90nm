@@ -70,6 +70,6 @@ This is a **documentation and evidence repository**. Native Custom Compiler libr
 
 ## Credits and sources
 
-Team: Nguyen Minh Quan, Nguyen Hong Minh and Nguyen Hoang Khang, University of Science, VNU-HCM. Quan's layout and verification roles follow his supplied CV.
+Team: Nguyen Minh Quan, Nguyen Hong Minh and Nguyen Hoang Khang, University of Science, VNU-HCM.
 
 The original team report and slides are preserved unchanged under `docs/original/`. Images in this repository are extracted from that report; [the figure index](docs/images/index.md) identifies their original captions. No new license is assigned to team or technology-provider material. See [source provenance](docs/PROVENANCE.md).
