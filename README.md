@@ -2,6 +2,15 @@
 
 A **16-bit SRAM array** built from 6T bit cells and a 2-to-4 row decoder, covering transistor sizing, schematic design, custom layout, physical verification and post-layout simulation.
 
+## Technical walkthrough
+
+| Chapter | Browse on GitHub |
+| --- | --- |
+| [Transistor-level design and sizing](docs/DESIGN.md) | 6T cell, address inverters, NAND2, WL drivers and complete array schematic |
+| [Pre-layout tests](docs/PRE-LAYOUT.md) | Testbench schematics and waveforms for read 0/1, write 0/1, hold, decoder and all four wordlines |
+| [Layout, DRC/LVS and post-PEX](docs/EVIDENCE.md) | Layouts and physical checks for the cell, decoder and array, plus the five extracted waveforms |
+
+[All 45 report figures](docs/images/index.md) · [Original report](docs/original/report.docx) · [Original presentation](docs/original/presentation.pptx)
 
 ![Layout of the 4×4 SRAM array from the original team report](docs/images/array-layout.png)
 
